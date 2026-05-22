@@ -72,23 +72,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120687.jpg?_wi=1",
           imageAlt: "Proces regeneracji",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457013.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457013.jpg?_wi=1",
           imageAlt: "Nowoczesne recykling",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-home-architecture_23-2151048190.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-home-architecture_23-2151048190.jpg?_wi=1",
           imageAlt: "Automatyzacja produkcji",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457015.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457015.jpg?_wi=1",
           imageAlt: "Nowoczesne biuro",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120697.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120697.jpg?_wi=1",
           imageAlt: "Produkty gotowe",
         },
         {
@@ -253,7 +253,7 @@ export default function LandingPage() {
           quote: "Jakość tonerów ECO Stampa jest porównywalna z oryginałami, a koszty spadły o połowę.",
           tag: "Biuro",
           avatarSrc: "http://img.b2bpic.net/free-photo/positive-middle-aged-business-leader-window_1262-5388.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120687.jpg?_wi=2",
           imageAlt: "business professional portrait office",
         },
         {
@@ -264,7 +264,7 @@ export default function LandingPage() {
           quote: "Profesjonalna obsługa i zawsze terminowe dostawy. Polecam każdemu.",
           tag: "Logistyka",
           avatarSrc: "http://img.b2bpic.net/free-photo/bearded-man-red-tie-shirt-wearing-glasses-looking-camera-smiling-presenting-copy-space-with-arm-his-handstanding-orange-background_141793-110723.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457013.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457013.jpg?_wi=2",
           imageAlt: "business professional portrait office",
         },
         {
@@ -275,7 +275,7 @@ export default function LandingPage() {
           quote: "Perfekcyjne odwzorowanie kolorów w moich wydrukach. ECO Stampa to najlepszy wybór.",
           tag: "Design",
           avatarSrc: "http://img.b2bpic.net/free-photo/happy-smiling-businesswoman-looking-camera-with-arms-crossed-portrait_1163-4337.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-home-architecture_23-2151048190.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-home-architecture_23-2151048190.jpg?_wi=2",
           imageAlt: "business professional portrait office",
         },
         {
@@ -286,7 +286,7 @@ export default function LandingPage() {
           quote: "Ekologia połączona z oszczędnością to model idealny dla mojego biznesu.",
           tag: "Biznes",
           avatarSrc: "http://img.b2bpic.net/free-photo/male-artist-painting-studio-with-watercolors_23-2149908447.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457015.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457015.jpg?_wi=2",
           imageAlt: "business professional portrait office",
         },
         {
@@ -297,7 +297,7 @@ export default function LandingPage() {
           quote: "Dzięki ECO Stampa nie martwię się już o zapasy tonerów w naszym biurze.",
           tag: "Administracja",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-man-using-portable-notebook-cafe-sitting-table-by-window-typing-something-frowning_343059-118.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120697.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cmyk-toners-assortment_23-2149120697.jpg?_wi=2",
           imageAlt: "business professional portrait office",
         },
       ]}
